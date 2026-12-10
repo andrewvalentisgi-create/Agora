@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "AGORÀ — The Philosopher’s Odyssey",
+  "short_name": "AGORÀ",
+  "description": "Filosofia greca, storia e pensiero critico in tre lingue",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f1e9",
+  "theme_color": "#213a3d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
